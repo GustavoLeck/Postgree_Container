@@ -11,7 +11,7 @@ volumes:
 
 services:
   postgree-db:
-    image: postgres:latest
+    image: postgres:19
     container_name: postgres-db
     hostname: postgres
     restart: always
